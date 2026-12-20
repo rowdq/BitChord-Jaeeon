@@ -23,8 +23,7 @@ jobs:
         with:
           java-version: '17'
           distribution: 'temurin'
-
-      - uses: gradle/actions/setup-gradle@v4
+          cache: gradle
 
       - name: Signing key
         env:
@@ -43,7 +42,7 @@ jobs:
       - run: chmod +x gradlew
 
       - name: Build prod release APKs
-        run: ./gradlew :app:assembleProdRelease --stacktrace
+        run: ./gradlew assembleProdRelease
 
       - name: Collect arm64 APK
         id: apk
