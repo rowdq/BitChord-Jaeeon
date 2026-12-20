@@ -3210,6 +3210,7 @@ private fun BitChordApp(
                                             null
                                         },
                                         contentPadding = listPadding,
+                                        onSortChange = AppSettings::setLibrarySort,
                                     )
                                 }
                             } else if (pageRoute == AppRoute.Moods) {
