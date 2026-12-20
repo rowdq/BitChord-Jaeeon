@@ -34,7 +34,7 @@ the same signing key. So the watch app takes the phone app's ids:
 
 | Watch build | Package | Pairs with |
 | --- | --- | --- |
-| `devDebug` | `com.dev.bitchord` | the phone's `devDebug` (debug key) |
+| `devDebug` | `com.jaeeon.bitchord.dev` | the phone's `devDebug` (debug key) |
 | `prodRelease` | `com.music.bitchord` | the phone's `prodRelease` (release key) |
 
 A watch build only finds a phone build of the same flavor **and** signed with
